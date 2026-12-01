@@ -4,9 +4,6 @@
 
 ${\space}$
 
-
-<img width="192" height="405" alt="download (25) (1)" src="https://github.com/user-attachments/assets/2a529e19-776f-4625-89a6-95d4f4b45066" />
-
 <table>
 <tr>
   <tr>
