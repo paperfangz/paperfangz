@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width=80%">
-      <img src="https://github.com/user-attachments/assets/cb2c577f-25b3-4d1b-a515-ecceacdae4fc" width="100%" alt="yorcrossleg" />
+      <img src="https://github.com/user-attachments/assets/2a529e19-776f-4625-89a6-95d4f4b45066" width="100%" alt="coquette" />
     </td>
     <td width="20%" align="center">
       <table>
