@@ -29,7 +29,7 @@
         <tr>
           <td align="center">
             <a href="https://github.com/whatsahearrt">
-              <img src="https://github.com/user-attachments/assets/7c254819-a2a0-48ce-94de-62968cb6e6c7" width="110" alt="main" />
+              <img src="https://github.com/user-attachments/assets/7c254819-a2a0-48ce-94de-62968cb6e6c7" width="130" alt="main" />
             </a>
           </td>
         </tr>
