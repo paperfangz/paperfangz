@@ -8,7 +8,7 @@
 
 <table>
   <tr>
-    <td width=100">
+    <td width=200">
       <img src="https://github.com/user-attachments/assets/2a529e19-776f-4625-89a6-95d4f4b45066" width="100%" alt="coquette" />
     </td>
     <td width=100" height="405" align="center">
