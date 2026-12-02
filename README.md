@@ -54,7 +54,7 @@ WIP PLS GET OUT
         <tr>
           <td align="center">
             <a href="https://guns.lol/rottique">
-              <img src="https://github.com/user-attachments/assets/e042fe63-6aab-407a-b7b8-449dbf4517d5" width="200" alt="rose" />
+              <img src="https://github.com/user-attachments/assets/10dcc1f4-187a-4c6d-ac19-7ab0dd644837" width="200" alt="rose" />
             </a>
           </td>
         </tr>
