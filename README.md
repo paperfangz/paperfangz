@@ -15,7 +15,7 @@ WIP PLS GET OUT
     <td width=192" height="405" align="center">
       <table>
         <tr>
-          <td align="center">${\color{#e0c6b9} ⏔⏔⏔ \space}$ ${\color{#ebe1d7} ꒰ }$ ${\color{#a24d5f} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#ebe1d7} ꒱ }$ ${\color{#e0c6b9} \space ⏔⏔⏔ }$</td>
+          <td align="center">${\color{#e0c6b9} ⏔⏔⏔}$ ${\color{#ebe1d7} ꒰ }$ ${\color{#a24d5f} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#ebe1d7} ꒱ }$ ${\color{#e0c6b9} \space ⏔⏔⏔ }$</td>
         </tr>
         <tr>
           <td align="center">
