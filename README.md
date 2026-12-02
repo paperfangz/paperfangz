@@ -34,7 +34,7 @@ WIP PLS GET OUT
         <tr>
           <td align="center">
             <a href="https://kiribaku.atabook.org/">
-              <img src="https://github.com/user-attachments/assets/a9667174-bc56-4534-9d1e-34e295176eed" width="200" alt="bowtiepurple" />
+              <img src="https://github.com/user-attachments/assets/a9667174-bc56-4534-9d1e-34e295176eed" width="100" alt="bowtiepurple" />
             </a>
           </td>
         </tr>
@@ -44,7 +44,7 @@ WIP PLS GET OUT
         <tr>
           <td align="center">
             <a href="https://github.com/whatsahearrt">
-              <img src="https://github.com/user-attachments/assets/7c254819-a2a0-48ce-94de-62968cb6e6c7" width="200" alt="main" />
+              <img src="https://github.com/user-attachments/assets/7c254819-a2a0-48ce-94de-62968cb6e6c7" width="100" alt="main" />
             </a>
           </td>
         </tr>
@@ -54,7 +54,7 @@ WIP PLS GET OUT
         <tr>
           <td align="center">
             <a href="https://guns.lol/rottique">
-              <img src="https://github.com/user-attachments/assets/6fb3fd4b-ebea-474b-831e-966cb39b8be7" width="200" alt="rose" />
+              <img src="https://github.com/user-attachments/assets/6fb3fd4b-ebea-474b-831e-966cb39b8be7" width="100" alt="rose" />
             </a>
           </td>
         </tr>
