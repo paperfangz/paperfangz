@@ -23,10 +23,10 @@ WIP PLS GET OUT
 
 <table>
   <tr>
-    <td width=80%">
+    <td width=200">
       <img src="https://github.com/user-attachments/assets/2a529e19-776f-4625-89a6-95d4f4b45066" width="100%" alt="coquette" />
     </td>
-    <td width="20%" align="center">
+    <td width=192" height="405" align="center">
       <table>
         <tr>
           <td align="center">${\color{#515d57} ⏔⏔⏔ ꒰ }$ ${\color{#7b8d8b} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#515d57} ꒱ ⏔⏔⏔ }$</td>
