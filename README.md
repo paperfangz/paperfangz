@@ -2,7 +2,6 @@
 
 
 
-WIP PLS GET OUT
 
 
 <img src="https://komarev.com/ghpvc/?username=paperfangz&label=۶ৎ&color=721f29&style=flat" alt="profile views" />
