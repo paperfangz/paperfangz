@@ -29,7 +29,7 @@ WIP PLS GET OUT
     <td width=192" height="405" align="center">
       <table>
         <tr>
-          <td align="center">${\color{#ebe1d7} ⏔⏔⏔ ꒰ }$ ${\color{#a24d5f} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#ebe1d7} ꒱ ⏔⏔⏔ }$</td>
+          <td align="center">${\color{#e0ccc3} ⏔⏔⏔ \space}$ ${\color{#ebe1d7} ꒰ }$ ${\color{#a24d5f} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#ebe1d7} ꒱ ⏔⏔⏔ }$</td>
         </tr>
         <tr>
           <td align="center">
