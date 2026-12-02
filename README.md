@@ -39,7 +39,7 @@ WIP PLS GET OUT
           </td>
         </tr>
         <tr>
-          <td align="center">${\color{#721f29} ⏔⏔⏔ \space}$ ${\color{#a24d5f} ⏔⏔⏔ ꒰ }$ ${\color{#e3dad1} 𝖒𝖆𝖎𝖓 }$ ${\color{#a24d5f} ꒱ ⏔⏔⏔ }$</td>
+          <td align="center">${\color{#721f29} ⏔⏔⏔ \space}$ ${\color{#a24d5f} ꒰ }$ ${\color{#e3dad1} 𝖒𝖆𝖎𝖓 }$ ${\color{#a24d5f} ꒱ }$ ${\color{#721f29} \space ⏔⏔⏔ }$</td>
         </tr>
         <tr>
           <td align="center">
