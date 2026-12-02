@@ -34,7 +34,7 @@ WIP PLS GET OUT
         <tr>
           <td align="center">
             <a href="https://kiribaku.atabook.org/">
-              <img src="https://github.com/user-attachments/assets/cc806ac2-d85e-4ba0-85dd-f7a443a6c86d" width="200" alt="bowtiepurple" />
+              <img src="https://github.com/user-attachments/assets/a9667174-bc56-4534-9d1e-34e295176eed" width="200" alt="bowtiepurple" />
             </a>
           </td>
         </tr>
@@ -44,7 +44,7 @@ WIP PLS GET OUT
         <tr>
           <td align="center">
             <a href="https://github.com/whatsahearrt">
-              <img src="https://github.com/user-attachments/assets/a9667174-bc56-4534-9d1e-34e295176eed" width="200" alt="main" />
+              <img src="https://github.com/user-attachments/assets/7c254819-a2a0-48ce-94de-62968cb6e6c7" width="200" alt="main" />
             </a>
           </td>
         </tr>
