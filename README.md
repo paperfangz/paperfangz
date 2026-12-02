@@ -11,7 +11,7 @@
     <td width=200">
       <img src="https://github.com/user-attachments/assets/2a529e19-776f-4625-89a6-95d4f4b45066" width="100%" alt="coquette" />
     </td>
-    <td width=192" height="405" align="center">
+    <td width=100" height="405" align="center">
       <table>
         <tr>
           <td align="center">${\color{#e0c6b9} ⏔⏔⏔}$ ${\color{#ebe1d7} ꒰ }$ ${\color{#a24d5f} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#ebe1d7} ꒱ }$ ${\color{#e0c6b9} ⏔⏔⏔ }$</td>
