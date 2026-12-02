@@ -29,7 +29,7 @@ WIP PLS GET OUT
     <td width=192" height="405" align="center">
       <table>
         <tr>
-          <td align="center">${\color{#515d57} ⏔⏔⏔ ꒰ }$ ${\color{#7b8d8b} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#515d57} ꒱ ⏔⏔⏔ }$</td>
+          <td align="center">${\color{#515d57} ⏔⏔⏔ ꒰ }$ ${\color{#a24d5f} 𝖆𝖙𝖆𝖇𝖚𝓴𝓴 }$ ${\color{#515d57} ꒱ ⏔⏔⏔ }$</td>
         </tr>
         <tr>
           <td align="center">
@@ -39,7 +39,7 @@ WIP PLS GET OUT
           </td>
         </tr>
         <tr>
-          <td align="center">${\color{#5a1a44} ⏔⏔⏔ ꒰ }$ ${\color{#823966} 𝖒𝖆𝖎𝖓 }$ ${\color{#5a1a44} ꒱ ⏔⏔⏔ }$</td>
+          <td align="center">${\color{#a24d5f} ⏔⏔⏔ ꒰ }$ ${\color{#e3dad1} 𝖒𝖆𝖎𝖓 }$ ${\color{#a24d5f} ꒱ ⏔⏔⏔ }$</td>
         </tr>
         <tr>
           <td align="center">
@@ -49,7 +49,7 @@ WIP PLS GET OUT
           </td>
         </tr>
         <tr>
-          <td align="center">${\color{#515d57} ⏔⏔⏔ ꒰ }$ ${\color{#7b8d8b} 𝖌𝖚𝖓𝖘 }$ ${\color{#515d57} ꒱ ⏔⏔⏔ }$</td>
+          <td align="center">${\color{#515d57} ⏔⏔⏔ ꒰ }$ ${\color{#a24d5f} 𝖌𝖚𝖓𝖘 }$ ${\color{#515d57} ꒱ ⏔⏔⏔ }$</td>
         </tr>
         <tr>
           <td align="center">
