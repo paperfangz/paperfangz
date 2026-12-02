@@ -35,7 +35,7 @@ WIP PLS GET OUT
           </td>
         </tr>
         <tr>
-          <td align="center">${\color{#ebe1d7} ⏔⏔⏔ ꒰ }$ ${\color{#a24d5f} 𝖌𝖚𝖓𝖘 }$ ${\color{#ebe1d7} ꒱ ⏔⏔⏔ }$</td>
+          <td align="center">${\color{#e0c6b9} ⏔⏔⏔ \space}$ ${\color{#ebe1d7} ⏔⏔⏔ ꒰ }$ ${\color{#a24d5f} 𝖌𝖚𝖓𝖘 }$ ${\color{#ebe1d7} ꒱ }$ ${color{#e0c6b9} \space ⏔⏔⏔ }$</td>
         </tr>
         <tr>
           <td align="center">
