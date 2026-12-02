@@ -57,3 +57,11 @@
     </td>
   </tr>
 </table>
+
+
+
+<img width="337" height="240" alt="coquette app icon💄 (1)" src="https://github.com/user-attachments/assets/cc806ac2-d85e-4ba0-85dd-f7a443a6c86d" />
+
+<img width="238" height="374" alt="download (27) (1)" src="https://github.com/user-attachments/assets/e042fe63-6aab-407a-b7b8-449dbf4517d5" />
+
+<img width="454" height="347" alt="download (28) (1)" src="https://github.com/user-attachments/assets/a5325dd4-b332-4e48-910c-8febcf573d93" />
