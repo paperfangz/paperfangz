@@ -5,7 +5,7 @@
   <tr>
     <td width="200">
       <div align="center">
-        <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=721f29&style=flat" alt="profile views" />
+        <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=653739&style=flat" alt="profile views" />
       </div>
     </td>
   </tr>
@@ -18,7 +18,7 @@
     <td width="200">
       <div align="center">
         <details>
-          <summary>${\color{#721f29} links \space}$</summary>
+          <summary>${\color{#653739} links \space}$</summary>
 
           [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
 
