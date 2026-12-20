@@ -16,14 +16,18 @@ wip
 <table>
 
 
-<details>
-</summary>${\color{#928950} extra \space}$></summary>
 
-  
+
+
+
+<details>
+<summary>${\color{#928950} extra \space}$</summary>
+
+
 [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
 
 [𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
 
 [𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
 
-</details>
+<details>
