@@ -16,11 +16,11 @@ wip
 <table>
 
 
-<details ${\color{#928950} extra \space}$>
+<details>
+  </summary>${\color{#928950} extra \space}$></summary>
 
   
 [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
-
 
 [𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
 
