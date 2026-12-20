@@ -3,19 +3,19 @@
 
 <table>
   <tr>
-    <td width="200">
+    <td width="400">
       <div align="center">
         <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=653739&style=flat" alt="profile views" />
       </div>
     </td>
   </tr>
   <tr>
-    <td width="200">
+    <td width="400">
       <img src="https://github.com/user-attachments/assets/e43a89b3-21e6-40f8-b51d-900da68eb28b" width="100%" alt="coquette" />
     </td>
   </tr>
   <tr>
-    <td width="200">
+    <td width="400">
       <div align="center">
         <details>
           <summary>${\color{#653739} links \space}$</summary>
