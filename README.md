@@ -20,7 +20,7 @@
         <details>
           <summary>${\color{#653739} links \space}$</summary>
 
-/space 
+${\space}$
           [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
           [𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
           [𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
