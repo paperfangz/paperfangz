@@ -16,8 +16,7 @@ wip
 <table>
 
 
-<details>
- ${\color{#928950} extra \space}$
+<details> ${\color{#928950} extra \space}$
 
   
 [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
