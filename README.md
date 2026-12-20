@@ -21,17 +21,18 @@ wip
 <table>
 
 
-
-
-
-
-<details>
+<table>
+  <tr>
+    <td width=200">
+      <div align="center">
+     <details>
 <summary>${\color{#721f29} links \space}$</summary>
 
 
 [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
 [𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
 [𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
-
-
+    </td>
+      
 <table>
+
