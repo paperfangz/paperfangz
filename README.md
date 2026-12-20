@@ -3,7 +3,7 @@
 
 wip
 
-
+<table>
 <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=721f29&style=flat" alt="profile views" />
 
 
@@ -27,3 +27,6 @@ wip
 [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
 [𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
 [𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
+
+
+<table>
