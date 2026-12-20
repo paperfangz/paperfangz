@@ -21,7 +21,7 @@ wip
 
 
 <details>
-<summary>${\color{#928950} extra \space}$</summary>
+<summary>${\color{#721f29} links \space}$</summary>
 
 
 [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
