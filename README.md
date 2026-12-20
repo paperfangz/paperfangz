@@ -1,38 +1,39 @@
-<div align="center">
 
+<div align="center">
 
 wip
 
 <table>
   <tr>
-    <td width=200">
+    <td width="200">
       <div align="center">
-     <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=721f29&style=flat" alt="profile views" />
+        <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=721f29&style=flat" alt="profile views" />
+      </div>
     </td>
-      
-<table>
-
-<table>
+  </tr>
   <tr>
-    <td width=200">
+    <td width="200">
       <img src="https://github.com/user-attachments/assets/e43a89b3-21e6-40f8-b51d-900da68eb28b" width="100%" alt="coquette" />
     </td>
-      
-<table>
-
-
-<table>
+  </tr>
   <tr>
-    <td width=200">
+    <td width="200">
       <div align="center">
-     <details>
-<summary>${\color{#721f29} links \space}$</summary>
+        <details>
+          <summary>${\color{#721f29} links \space}$</summary>
 
+          [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
 
-[𝖆𝖙𝖆](https://kiribaku.atabook.org/)
-[𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
-[𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
+          [𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
+
+          [𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
+
+        </details>
+      </div>
     </td>
-      
-<table>
+  </tr>
+</table>
+
+</div>
+
 
