@@ -6,6 +6,7 @@ wip
 <table>
   <tr>
     <td width=200">
+      <div align="center">
      <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=721f29&style=flat" alt="profile views" />
     </td>
       
