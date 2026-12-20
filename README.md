@@ -29,5 +29,3 @@ wip
 [𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
 
 [𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
-
-<details>
