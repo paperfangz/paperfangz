@@ -1,8 +1,6 @@
 
 <div align="center">
 
-wip
-
 <table>
   <tr>
     <td width="200">
