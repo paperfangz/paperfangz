@@ -1,27 +1,20 @@
 
 <div align="center">
 
-
-<img width="1077" height="1107" alt="thebody" src="https://github.com/user-attachments/assets/9e744b06-e06e-44f9-b5e2-aebb304eabf5" />
-
-
-
-
-
 <table>
   <tr>
     <td width="400">
       <div align="center">
 ${\space}$
      ${\color{#9e8b85} ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space}$
-        <img src="https://github.com/user-attachments/assets/9e744b06-e06e-44f9-b5e2-aebb304eabf5" alt="profile views" />
+        <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=653739&style=flat" alt="profile views" />
       ${\color{#9e8b85} \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱}$
       </div>
     </td>
   </tr>
   <tr>
     <td width="400">
-      <img src="https://github.com/user-attachments/assets/e43a89b3-21e6-40f8-b51d-900da68eb28b" width="100%" alt="coquette" />
+      <img src= "https://github.com/user-attachments/assets/9e744b06-e06e-44f9-b5e2-aebb304eabf5" width="100%" alt="coquette" />
     </td>
   </tr>
   <tr>
@@ -41,5 +34,4 @@ ${\space}$
 </table>
 
 </div>
-
 
