@@ -22,8 +22,8 @@ wip
 [𝖆𝖙𝖆](https://kiribaku.atabook.org/)
 
 
-[𝖒𝖆𝖎𝖓](https://kiribaku.atabook.org/)
+[𝖒𝖆𝖎𝖓](https://github.com/whatsahearrt)
 
-[𝖌𝖚𝖓𝖘](https://kiribaku.atabook.org/)
+[𝖌𝖚𝖓𝖘](https://guns.lol/rottique)
 
 </details>
