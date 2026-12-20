@@ -7,7 +7,7 @@
       <div align="center">
 ${\space}$
      ${\color{#9e8b85} ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space}$
-        <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=a38181&style=flat" alt="profile views" />
+        <img src="https://komarev.com/ghpvc/?username=paperfangz&label=lions&color=8e8f96&style=flat" alt="profile views" />
       ${\color{#9e8b85} \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱ \space ♱}$
       </div>
     </td>
