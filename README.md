@@ -34,7 +34,3 @@ ${\space}$
 </table>
 
 </div>
-
-
-
-https://www.tiktok.com/@biljnv_/video/7717405091602517270?is_from_webapp=1&sender_device=pc&web_id=7694392872263353857
